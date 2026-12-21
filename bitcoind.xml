@@ -3,6 +3,54 @@
   <Name>bitcoind</Name>
   <Repository>ofawx/bitcoind</Repository>
   <Registry>https://hub.docker.com/r/ofawx/bitcoind/</Registry>
+  <Branch>
+    <Tag>latest</Tag>
+    <TagDescription>Newest Bitcoin Core release. Moving from 28.x or 29.x with a wallet? Migrate it first: see the upgrade guide at github.com/ofawx/docker-bitcoind</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>32</Tag>
+    <TagDescription>Newest Bitcoin Core 32.x release</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>31</Tag>
+    <TagDescription>Newest Bitcoin Core 31.x release</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>30</Tag>
+    <TagDescription>Newest Bitcoin Core 30.x release</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>29</Tag>
+    <TagDescription>Newest Bitcoin Core 29.x release. Still loads legacy (Berkeley DB) wallets, which 30.0 and later can't</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>28</Tag>
+    <TagDescription>Newest Bitcoin Core 28.x release. Still loads legacy (Berkeley DB) wallets, which 30.0 and later can't</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>32.1</Tag>
+    <TagDescription>Bitcoin Core v32.1 exactly</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>31.3</Tag>
+    <TagDescription>Bitcoin Core v31.3 exactly</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>30.5</Tag>
+    <TagDescription>Bitcoin Core v30.5 exactly</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>29.5</Tag>
+    <TagDescription>Bitcoin Core v29.5 exactly</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>28.4</Tag>
+    <TagDescription>Bitcoin Core v28.4 exactly</TagDescription>
+  </Branch>
+  <Branch>
+    <Tag>28.1</Tag>
+    <TagDescription>Bitcoin Core v28.1 exactly</TagDescription>
+  </Branch>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
